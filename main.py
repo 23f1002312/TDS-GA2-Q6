@@ -24,8 +24,13 @@ logs = deque(maxlen=1000)
 
 # Prometheus counter
 REQUEST_COUNTER = Counter(
-    "http_requests_total",
+#    "http_requests_total",
+#    "Total HTTP requests"
+
+#    REQUEST_COUNTER = Counter(
+    "http_requests",
     "Total HTTP requests"
+
 )
 
 
